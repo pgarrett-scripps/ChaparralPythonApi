@@ -1,4 +1,6 @@
-## Chaparral Python API
+# Chaparral Python API
+
+[![PyPI](https://img.shields.io/pypi/v/chaparralapi)](https://pypi.org/project/chaparralapi/)
 
 This Python package is a wrapper for the Chaparral API. It provides a simple and convenient interface for interacting with the Chaparral platform.
 
@@ -14,7 +16,7 @@ pip install chaparralapi
 
 ## Example Usage
 
-Here's a quick example of how to use the Chaparral API client:
+Here's a quick example of how to use the Chaparral API client. The token comes from a logged-in browser session and expires after 8 hours (see [Obtaining the API Token](#obtaining-the-api-token)).
 
 ```python
 from chaparralapi import Client
@@ -42,8 +44,6 @@ To get your Chaparral API token, follow these steps:
 4. Look for a REST API call and inspect its headers.
 5. Copy the token from the `Authorization` header.
 6. The token will be valid for 8 hours.
-
-Sure, here is the updated README to include the new endpoints in the `Client` class:
 
 ## Endpoints
 
